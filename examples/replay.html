@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grocery Pack carry comparison</title>
+<style>
+body{max-width:950px;margin:34px auto;padding:0 18px;font:16px system-ui;color:#35203c;background:#fff7df}
+h1{margin-bottom:3px}p{line-height:1.55}.compare,.bags{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+article{padding:14px 18px;border-radius:14px;background:white;border:1px solid #ddc08a}
+.bag{height:200px;border:2px solid #936738;border-top:0;position:relative;margin-top:23px;border-radius:0 0 7px 7px;background:#fff4cc}
+.item{position:absolute;box-sizing:border-box;border:1px solid #795b83;border-radius:4px;display:grid;place-content:center;text-align:center;
+background:#eadcf6;color:#462656;font-size:12px;font-weight:600}.defect{background:#ffb4a3;outline:2px solid #9d2d31;z-index:1}
+.ok{color:#065d49}.bad{color:#9d2d31}li{margin:4px 0}footer{margin-top:22px}
+@media(max-width:620px){.compare{grid-template-columns:1fr}}
+</style>
+<h1>Same groceries. Different carry.</h1>
+<p>Both policies receive the same order. The final lift and tilt check finds failures after the bags look full.</p>
+<main class="compare" id="comparison"></main>
+<footer>Highlighted items were crushed, unsupported under tilt, or laid flat against their orientation requirement.</footer>
+<script id="payload" type="application/json">[{"fixture": {"seed": 10000, "items": [{"key": "bread-1", "mass": 1.0, "width": 2, "height": 1, "pressure_limit": 0.9, "friction": 0.52, "upright": false}, {"key": "juice-2", "mass": 3.0, "width": 1, "height": 2, "pressure_limit": 8.0, "friction": 0.43, "upright": true}, {"key": "eggs-3", "mass": 1.5, "width": 2, "height": 1, "pressure_limit": 1.2, "friction": 0.48, "upright": false}, {"key": "yogurt-4", "mass": 1.5, "width": 1, "height": 1, "pressure_limit": 3.0, "friction": 0.48, "upright": false}, {"key": "can-5", "mass": 3.0, "width": 1, "height": 1, "pressure_limit": 15.0, "friction": 0.57, "upright": false}, {"key": "can-6", "mass": 3.0, "width": 1, "height": 1, "pressure_limit": 15.0, "friction": 0.57, "upright": false}], "bag_limit": 9.0, "tilt": 21, "turns": 10}, "actions": [{"action": "Place", "item": "bread-1", "bag": 0, "lane": 0, "flat": false, "reward": 0.025}, {"action": "Place", "item": "juice-2", "bag": 0, "lane": 0, "flat": false, "reward": 0.025}, {"action": "Place", "item": "eggs-3", "bag": 0, "lane": 0, "flat": false, "reward": 0.025}, {"action": "Place", "item": "yogurt-4", "bag": 0, "lane": 0, "flat": false, "reward": 0.025}, {"action": "Place", "item": "can-5", "bag": 0, "lane": 1, "flat": false, "reward": 0.025}, {"action": "Place", "item": "can-6", "bag": 0, "lane": 2, "flat": false, "reward": 0.025}, {"action": "Finish", "reward": -1.015}], "placed": [{"item": {"key": "bread-1", "mass": 1.0, "width": 2, "height": 1, "pressure_limit": 0.9, "friction": 0.52, "upright": false}, "bag": 0, "lane": 0, "width": 2, "level": 0, "height": 1, "flat": false}, {"item": {"key": "juice-2", "mass": 3.0, "width": 1, "height": 2, "pressure_limit": 8.0, "friction": 0.43, "upright": true}, "bag": 0, "lane": 0, "width": 1, "level": 1, "height": 2, "flat": false}, {"item": {"key": "eggs-3", "mass": 1.5, "width": 2, "height": 1, "pressure_limit": 1.2, "friction": 0.48, "upright": false}, "bag": 0, "lane": 0, "width": 2, "level": 3, "height": 1, "flat": false}, {"item": {"key": "yogurt-4", "mass": 1.5, "width": 1, "height": 1, "pressure_limit": 3.0, "friction": 0.48, "upright": false}, "bag": 0, "lane": 0, "width": 1, "level": 4, "height": 1, "flat": false}, {"item": {"key": "can-5", "mass": 3.0, "width": 1, "height": 1, "pressure_limit": 15.0, "friction": 0.57, "upright": false}, "bag": 0, "lane": 1, "width": 1, "level": 4, "height": 1, "flat": false}, {"item": {"key": "can-6", "mass": 3.0, "width": 1, "height": 1, "pressure_limit": 15.0, "friction": 0.57, "upright": false}, "bag": 0, "lane": 2, "width": 1, "level": 0, "height": 1, "flat": false}], "score": {"success": false, "missing": 0, "carry": {"crushed": ["bread-1", "eggs-3"], "fallen": ["eggs-3"], "wrong_orientation": [], "overloaded": [0], "tipping": []}, "turns": 7}}, {"fixture": {"seed": 10000, "items": [{"key": "bread-1", "mass": 1.0, "width": 2, "height": 1, "pressure_limit": 0.9, "friction": 0.52, "upright": false}, {"key": "juice-2", "mass": 3.0, "width": 1, "height": 2, "pressure_limit": 8.0, "friction": 0.43, "upright": true}, {"key": "eggs-3", "mass": 1.5, "width": 2, "height": 1, "pressure_limit": 1.2, "friction": 0.48, "upright": false}, {"key": "yogurt-4", "mass": 1.5, "width": 1, "height": 1, "pressure_limit": 3.0, "friction": 0.48, "upright": false}, {"key": "can-5", "mass": 3.0, "width": 1, "height": 1, "pressure_limit": 15.0, "friction": 0.57, "upright": false}, {"key": "can-6", "mass": 3.0, "width": 1, "height": 1, "pressure_limit": 15.0, "friction": 0.57, "upright": false}], "bag_limit": 9.0, "tilt": 21, "turns": 10}, "actions": [{"action": "Place", "item": "can-5", "bag": 0, "lane": 1, "flat": false, "reward": 0.025}, {"action": "Place", "item": "can-6", "bag": 1, "lane": 1, "flat": false, "reward": 0.025}, {"action": "Place", "item": "juice-2", "bag": 0, "lane": 0, "flat": false, "reward": 0.025}, {"action": "Place", "item": "yogurt-4", "bag": 1, "lane": 0, "flat": false, "reward": 0.025}, {"action": "Place", "item": "eggs-3", "bag": 1, "lane": 0, "flat": false, "reward": 0.025}, {"action": "Place", "item": "bread-1", "bag": 1, "lane": 0, "flat": false, "reward": 0.025}, {"action": "Finish", "reward": 1.485}], "placed": [{"item": {"key": "can-5", "mass": 3.0, "width": 1, "height": 1, "pressure_limit": 15.0, "friction": 0.57, "upright": false}, "bag": 0, "lane": 1, "width": 1, "level": 0, "height": 1, "flat": false}, {"item": {"key": "can-6", "mass": 3.0, "width": 1, "height": 1, "pressure_limit": 15.0, "friction": 0.57, "upright": false}, "bag": 1, "lane": 1, "width": 1, "level": 0, "height": 1, "flat": false}, {"item": {"key": "juice-2", "mass": 3.0, "width": 1, "height": 2, "pressure_limit": 8.0, "friction": 0.43, "upright": true}, "bag": 0, "lane": 0, "width": 1, "level": 0, "height": 2, "flat": false}, {"item": {"key": "yogurt-4", "mass": 1.5, "width": 1, "height": 1, "pressure_limit": 3.0, "friction": 0.48, "upright": false}, "bag": 1, "lane": 0, "width": 1, "level": 0, "height": 1, "flat": false}, {"item": {"key": "eggs-3", "mass": 1.5, "width": 2, "height": 1, "pressure_limit": 1.2, "friction": 0.48, "upright": false}, "bag": 1, "lane": 0, "width": 2, "level": 1, "height": 1, "flat": false}, {"item": {"key": "bread-1", "mass": 1.0, "width": 2, "height": 1, "pressure_limit": 0.9, "friction": 0.52, "upright": false}, "bag": 1, "lane": 0, "width": 2, "level": 2, "height": 1, "flat": false}], "score": {"success": true, "missing": 0, "carry": {"crushed": [], "fallen": [], "wrong_orientation": [], "overloaded": [], "tipping": []}, "turns": 7}}]</script>
+<script>
+const data=JSON.parse(document.getElementById('payload').textContent);
+const add=(p,t,v,klass)=>{const x=document.createElement(t);if(v)x.textContent=v;if(klass)x.className=klass;p.append(x);return x};
+for(const [i,run] of data.entries()){
+ const card=add(document.getElementById('comparison'),'article');
+ add(card,'h2',i?'Constraint-aware rule':'First fit');
+ const audit=run.score.carry;
+ add(card,'p',(run.score.success?'Carry passed':'Carry failed')+' · Missing items: '+run.score.missing,
+     run.score.success?'ok':'bad');
+ const bags=add(card,'div',null,'bags');
+ const marked=new Set([...audit.crushed,...audit.fallen,...audit.wrong_orientation]);
+ for(let b=0;b<2;b++){
+   const panel=add(bags,'section');add(panel,'b','Bag '+(b+1));
+   const bag=add(panel,'div',null,'bag');
+   for(const item of run.placed.filter(p=>p.bag===b)){
+    const x=add(bag,'div',item.item.key,'item'+(marked.has(item.item.key)?' defect':''));
+    Object.assign(x.style,{left:100*item.lane/3+'%',width:100*item.width/3+'%',
+                          bottom:20*item.level+'%',height:20*item.height+'%'});
+   }
+ }
+ const list=add(card,'ul');
+ for(const [key,items] of Object.entries(audit)){
+   if(items.length)add(list,'li',key.replace('_',' ')+': '+items.map(x=>typeof x==='number'?'bag '+(x+1):x).join(', '));
+ }
+ if(!list.children.length)add(list,'li','No carry defects');
+}
+</script></html>

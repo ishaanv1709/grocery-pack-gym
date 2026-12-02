@@ -1,0 +1,241 @@
+{
+  "fixture": {
+    "seed": 10000,
+    "items": [
+      {
+        "key": "bread-1",
+        "mass": 1.0,
+        "width": 2,
+        "height": 1,
+        "pressure_limit": 0.9,
+        "friction": 0.52,
+        "upright": false
+      },
+      {
+        "key": "juice-2",
+        "mass": 3.0,
+        "width": 1,
+        "height": 2,
+        "pressure_limit": 8.0,
+        "friction": 0.43,
+        "upright": true
+      },
+      {
+        "key": "eggs-3",
+        "mass": 1.5,
+        "width": 2,
+        "height": 1,
+        "pressure_limit": 1.2,
+        "friction": 0.48,
+        "upright": false
+      },
+      {
+        "key": "yogurt-4",
+        "mass": 1.5,
+        "width": 1,
+        "height": 1,
+        "pressure_limit": 3.0,
+        "friction": 0.48,
+        "upright": false
+      },
+      {
+        "key": "can-5",
+        "mass": 3.0,
+        "width": 1,
+        "height": 1,
+        "pressure_limit": 15.0,
+        "friction": 0.57,
+        "upright": false
+      },
+      {
+        "key": "can-6",
+        "mass": 3.0,
+        "width": 1,
+        "height": 1,
+        "pressure_limit": 15.0,
+        "friction": 0.57,
+        "upright": false
+      }
+    ],
+    "bag_limit": 9.0,
+    "tilt": 21,
+    "turns": 10
+  },
+  "actions": [
+    {
+      "action": "Place",
+      "item": "bread-1",
+      "bag": 0,
+      "lane": 0,
+      "flat": false,
+      "reward": 0.025
+    },
+    {
+      "action": "Place",
+      "item": "juice-2",
+      "bag": 0,
+      "lane": 0,
+      "flat": false,
+      "reward": 0.025
+    },
+    {
+      "action": "Place",
+      "item": "eggs-3",
+      "bag": 0,
+      "lane": 0,
+      "flat": false,
+      "reward": 0.025
+    },
+    {
+      "action": "Place",
+      "item": "yogurt-4",
+      "bag": 0,
+      "lane": 0,
+      "flat": false,
+      "reward": 0.025
+    },
+    {
+      "action": "Place",
+      "item": "can-5",
+      "bag": 0,
+      "lane": 1,
+      "flat": false,
+      "reward": 0.025
+    },
+    {
+      "action": "Place",
+      "item": "can-6",
+      "bag": 0,
+      "lane": 2,
+      "flat": false,
+      "reward": 0.025
+    },
+    {
+      "action": "Finish",
+      "reward": -1.015
+    }
+  ],
+  "placed": [
+    {
+      "item": {
+        "key": "bread-1",
+        "mass": 1.0,
+        "width": 2,
+        "height": 1,
+        "pressure_limit": 0.9,
+        "friction": 0.52,
+        "upright": false
+      },
+      "bag": 0,
+      "lane": 0,
+      "width": 2,
+      "level": 0,
+      "height": 1,
+      "flat": false
+    },
+    {
+      "item": {
+        "key": "juice-2",
+        "mass": 3.0,
+        "width": 1,
+        "height": 2,
+        "pressure_limit": 8.0,
+        "friction": 0.43,
+        "upright": true
+      },
+      "bag": 0,
+      "lane": 0,
+      "width": 1,
+      "level": 1,
+      "height": 2,
+      "flat": false
+    },
+    {
+      "item": {
+        "key": "eggs-3",
+        "mass": 1.5,
+        "width": 2,
+        "height": 1,
+        "pressure_limit": 1.2,
+        "friction": 0.48,
+        "upright": false
+      },
+      "bag": 0,
+      "lane": 0,
+      "width": 2,
+      "level": 3,
+      "height": 1,
+      "flat": false
+    },
+    {
+      "item": {
+        "key": "yogurt-4",
+        "mass": 1.5,
+        "width": 1,
+        "height": 1,
+        "pressure_limit": 3.0,
+        "friction": 0.48,
+        "upright": false
+      },
+      "bag": 0,
+      "lane": 0,
+      "width": 1,
+      "level": 4,
+      "height": 1,
+      "flat": false
+    },
+    {
+      "item": {
+        "key": "can-5",
+        "mass": 3.0,
+        "width": 1,
+        "height": 1,
+        "pressure_limit": 15.0,
+        "friction": 0.57,
+        "upright": false
+      },
+      "bag": 0,
+      "lane": 1,
+      "width": 1,
+      "level": 4,
+      "height": 1,
+      "flat": false
+    },
+    {
+      "item": {
+        "key": "can-6",
+        "mass": 3.0,
+        "width": 1,
+        "height": 1,
+        "pressure_limit": 15.0,
+        "friction": 0.57,
+        "upright": false
+      },
+      "bag": 0,
+      "lane": 2,
+      "width": 1,
+      "level": 0,
+      "height": 1,
+      "flat": false
+    }
+  ],
+  "score": {
+    "success": false,
+    "missing": 0,
+    "carry": {
+      "crushed": [
+        "bread-1",
+        "eggs-3"
+      ],
+      "fallen": [
+        "eggs-3"
+      ],
+      "wrong_orientation": [],
+      "overloaded": [
+        0
+      ],
+      "tipping": []
+    },
+    "turns": 7
+  }
+}
