@@ -20,6 +20,10 @@ python -m unittest discover -s tests -v
 
 Both demo commands pack the same groceries. Open `examples/replay.html` locally to see both layouts and the terminal carry report side by side.
 
+## Architecture
+
+![Packing workflow showing the two bags and the placement, lift, tilt, and scoring checks](docs/architecture.png)
+
 ## How the carry check works
 
 1. **Pack.** Each bag has three lanes. Items can span lanes, rest on other items, or remain unpacked. The agent can remove an exposed item and try again.
